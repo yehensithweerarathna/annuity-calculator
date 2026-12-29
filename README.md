@@ -17,6 +17,9 @@ A simple Streamlit web app to calculate the future value, total principal, and t
 - Total principal (LKR)
 - Total interest earned (LKR)
 
+##Preview
+
+
 ## Run Locally
 ```bash
 pip install -r requirements.txt
