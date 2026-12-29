@@ -55,13 +55,14 @@ with tab1:
           elif pmt==0 and i !=0 :
                 if st.button("Calculate",key="cal_4"):
                                 st.info("Since PMT is 0, FV is calculated using only the Present Value (PV).")
+                                col1,col2,col3=st.columns(3)
                 
-                                
-                                st.metric(label="Future Value",value=f"{com:,.2f} LKR")
-      
-                                st.metric(label="Total Principal",value=f"{pv:,.2f} LKR")
-
-                                st.metric(label="Total interest earned",value=f"{(com-pv):,.2f} LKR")
+                                with col1:
+                                    st.metric(label="Future Value",value=f"{com:,.2f} LKR")
+                                with col2:
+                                    st.metric(label="Total Principal",value=f"{pv:,.2f} LKR")
+                                with col3:
+                                    st.metric(label="Total interest earned",value=f"{(com-pv):,.2f} LKR")
 
                                 
                 
