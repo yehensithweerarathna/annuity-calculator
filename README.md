@@ -23,6 +23,11 @@ A simple Streamlit web app to calculate the future value, total principal, and t
 <img width="921" height="652" alt="image" src="https://github.com/user-attachments/assets/f0d9e41b-9399-4094-a7c0-faba3199f267" />
 <img width="936" height="443" alt="image" src="https://github.com/user-attachments/assets/0ffeeafa-95df-48e0-a9eb-f99964d74778" />
 
+## tech stack
+- python
+- streamlit
+
+
 
 
 
